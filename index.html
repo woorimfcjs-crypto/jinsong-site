@@ -1,0 +1,699 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><style>html{color-scheme:dark}body{margin:0}img{max-width:100%}[hidden]{display:none!important}:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}</style>
+<title>진송추어탕 홈페이지 시안</title>
+<meta name="description" content="2015년 양산에서 시작한 추어탕 전문 브랜드 진송추어탕. 부산·울산·경남·경북 17개 매장 운영. 추어탕 가맹·창업 상담 055-387-1995.">
+<link rel="canonical" href="https://www.jinsong.co.kr/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="진송추어탕">
+<meta property="og:title" content="진송추어탕 | 추어탕 가맹·창업 안내">
+<meta property="og:description" content="양산의 한 그릇에서 열일곱 개의 매장으로. 진송추어탕 브랜드와 매장, 가맹 상담 안내.">
+<meta property="og:url" content="https://www.jinsong.co.kr/">
+<meta property="og:image" content="https://www.jinsong.co.kr/img/hero2.jpg">
+<meta property="og:locale" content="ko_KR">
+<!-- 도메인 연결 후 검색 등록 시 발급되는 확인 코드를 아래에 넣습니다 -->
+<!-- <meta name="naver-site-verification" content=""> -->
+<!-- <meta name="google-site-verification" content=""> -->
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"진송추어탕","url":"https://www.jinsong.co.kr/","logo":"https://www.jinsong.co.kr/img/logo.png","foundingDate":"2015","email":"woorimfc@gmail.com","telephone":"+82-55-387-1995","sameAs":["https://www.instagram.com/jinsong.ysb/","https://blog.naver.com/jinsong1995"]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Song+Myung&family=IBM+Plex+Sans+KR:wght@400;500;600&display=swap">
+<style>
+/* Layout: 먹색 바탕 위 밝은 글씨. 넓은 여백의 세로 흐름, 섹션마다 한 가지 메시지. 인주색은 강조 한 곳에만. 사진이 따뜻함을 더한다. 의도적으로 어두운 한 가지 테마로 고정. */
+:root{
+  --paper:#2A2825; --paper-2:#34312C; --ink:#F1ECE3; --ink-2:#BDB6AA;
+  --indigo:#A9C0CC; --seal:#E07A6E; --line:#4A453E; --todo:#E5B25A; --todo-bg:#3A3024;
+  --hero-ink:#F6F1E8; --hero-shade:#1F1D1A; --deep:#3A3631; --band:#38423F; color-scheme:dark;
+  --f-display:"Song Myung","Nanum Myeongjo","Batang",serif;
+  --f-body:"IBM Plex Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+  --wrap:1120px;
+}
+.logo-d{display:none!important}.logo-l{display:block!important}
+
+*{box-sizing:border-box}
+body{background:var(--paper);color:var(--ink);font-family:var(--f-body);font-size:16px;line-height:1.7;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:30;background:var(--paper)}
+a{color:inherit}
+h1,h2,h3{font-family:var(--f-display);font-weight:400;line-height:1.3;text-wrap:balance;margin:0}
+p{margin:0}
+.wrap{max-width:var(--wrap);margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.eyebrow{font-size:13px;letter-spacing:.14em;color:var(--indigo);font-weight:600}
+:focus-visible{outline:2px solid var(--indigo);outline-offset:3px}
+
+/* 검토 표시 */
+.todo{display:inline-block;font-family:var(--f-body);font-size:12px;line-height:1.4;color:var(--todo);background:var(--todo-bg);border:1px dashed var(--todo);border-radius:3px;padding:1px 6px;margin-left:6px;vertical-align:middle;letter-spacing:0;font-weight:500;white-space:nowrap}
+body.clean .todo{display:none}
+.ph{position:relative;background:var(--paper-2);border:1px dashed var(--line);display:flex;align-items:center;justify-content:center;text-align:center;color:var(--ink-2);font-size:13px;padding:12px;max-width:100%}
+body.clean .ph{border-style:solid;border-color:transparent}
+
+/* 헤더 */
+header.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:color-mix(in srgb,var(--paper) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.brand img{height:40px;width:auto;display:block}
+.seal{display:inline-grid;place-items:center;width:30px;height:30px;background:var(--seal);color:#fff;font-family:var(--f-display);font-size:12px;line-height:1;writing-mode:vertical-rl;border-radius:2px;letter-spacing:.05em}
+nav.menu{display:flex;gap:4px;flex-wrap:wrap}
+nav.menu a{text-decoration:none;font-size:15px;padding:8px 12px;border-radius:2px;color:var(--ink-2)}
+nav.menu a:hover{color:var(--ink);background:var(--paper-2)}
+nav.menu a.cta{color:var(--paper);background:var(--ink)}
+nav.menu a.cta:hover{background:var(--indigo);color:#fff}
+
+/* 히어로 */
+.hero{position:relative;background:var(--hero-shade);color:var(--hero-ink);overflow:hidden}
+.slides{position:relative;width:100%;aspect-ratio:16/9;max-height:min(78vh,760px);overflow:hidden;background:var(--hero-shade)}
+.slide{position:absolute;inset:0;background:center/cover no-repeat;opacity:0;transition:opacity 1.2s ease}
+.slide.on{opacity:1}
+.slides::after{content:"";position:absolute;inset:auto 0 0;height:42%;background:linear-gradient(180deg,transparent,var(--hero-shade));pointer-events:none}
+.dots{position:absolute;right:max(12px,env(safe-area-inset-right,0px));top:10px;z-index:4;display:flex;gap:2px}
+.hero > .wrap{z-index:3;margin-top:calc(-1 * clamp(150px,17vw,240px))}
+@media (max-width:700px){.hero > .wrap{margin-top:-64px}}
+.dots button{width:44px;height:28px;border:0;background:transparent;cursor:pointer;display:grid;place-items:center;padding:0}
+.dots button::before{content:"";width:22px;height:3px;background:rgba(244,243,238,.4);transition:background .3s}
+.dots button[aria-current="true"]::before{background:#F4F3EE}
+.dots button:focus-visible{outline:2px solid #F4F3EE;outline-offset:-4px}
+.film{padding-block:clamp(40px,6vw,72px) 0}
+.vid{aspect-ratio:16/9;width:100%}
+.vid video{display:block;width:100%;height:100%;object-fit:cover}
+.hero .wrap{position:relative;width:100%;padding-block:40px clamp(36px,5vw,64px)}
+.hero h1{font-size:clamp(30px,4.4vw,52px);max-width:13em;letter-spacing:.01em}
+.hero p.lead{margin-top:20px;max-width:34em;font-size:clamp(16px,1.8vw,19px);color:rgba(244,243,238,.82)}
+.hero .actions{margin-top:36px;display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-size:15px;font-weight:500;padding:13px 22px;border-radius:2px;border:1px solid transparent;cursor:pointer;font-family:var(--f-body)}
+.btn.solid{background:var(--hero-ink);color:var(--hero-shade)}
+.btn.line{border-color:rgba(244,243,238,.5);color:var(--hero-ink);background:transparent}
+.btn.ink{background:var(--ink);color:var(--paper)}
+.btn.ink:hover{background:var(--indigo);color:#fff}
+.btn.ghost{border-color:var(--line);color:var(--ink);background:transparent}
+
+/* 숫자 띠 */
+.facts{border-bottom:1px solid var(--line)}
+.facts .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));}
+.fact{padding-block:28px;padding-inline:20px;border-left:1px solid var(--line)}
+.fact:first-child{border-left:0;padding-left:0}
+.fact b{display:block;font-family:var(--f-display);font-weight:400;font-size:clamp(30px,4vw,44px);line-height:1.1;font-variant-numeric:tabular-nums}
+.fact span{font-size:14px;color:var(--ink-2)}
+@media (max-width:720px){.facts .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}.fact:nth-child(3){border-left:0;padding-left:0}.fact:nth-child(n+3){border-top:1px solid var(--line)}}
+
+section.block{padding-block:clamp(72px,10vw,120px)}
+.sec-head{display:grid;gap:14px;max-width:40em;margin-bottom:48px}
+.sec-head h2{font-size:clamp(28px,4vw,42px)}
+.sec-head p{color:var(--ink-2)}
+
+/* 브랜드 */
+.story{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(32px,6vw,80px);align-items:start}
+.story .photo{aspect-ratio:4/5}
+.story .text{display:grid;gap:22px}
+.story blockquote{margin:0;font-family:var(--f-display);font-size:clamp(22px,2.6vw,28px);line-height:1.55;border-left:2px solid var(--seal);padding-left:20px}
+.story .text p{color:var(--ink-2);max-width:34em}
+.principles{margin-top:56px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border-top:1px solid var(--ink)}
+.principles div{padding:24px 24px 0 0}
+.principles div+div{padding-left:24px;border-left:1px solid var(--line)}
+.principles h3{font-size:21px;margin-bottom:8px}
+.principles p{font-size:15px;color:var(--ink-2)}
+@media (max-width:820px){.story{grid-template-columns:1fr}.story .photo{aspect-ratio:16/10!important}.principles{grid-template-columns:1fr}.principles div+div{padding-left:0;border-left:0;border-top:1px solid var(--line)}.principles div{padding:20px 0}}
+
+/* 메뉴 배너 */
+.menu-banner{background:var(--band);color:#F4F3EE}
+/* 밝은 포인트 띠: 사진 없이 글이 중심인 구간은 백자색으로 */
+#franchise,.online{--paper:#F2F1EC;--paper-2:#E6E4DC;--ink:#1D2125;--ink-2:#4B5158;--indigo:#2E4A5E;--seal:#A3322A;--line:#CCC8BE;background:var(--paper);color:var(--ink);color-scheme:light}
+.online{background:#E9E6DE;border-color:#D6D1C6}
+/* 가맹 안내 → 가맹 상담: 백자색이 먹색으로 천천히 이어지도록 */
+#franchise{padding-bottom:calc(clamp(72px,10vw,120px) + clamp(120px,16vw,220px));background:linear-gradient(180deg,#F2F1EC 0,#F2F1EC calc(100% - clamp(160px,22vw,300px)),#C9C5BC calc(100% - clamp(110px,15vw,200px)),#1F1D1A 100%)}
+/* 전체 매장 → 집에서 만나는 진송: 먹색이 베이지로 천천히 밝아지도록 */
+.stores{padding-bottom:calc(clamp(72px,10vw,120px) + clamp(120px,16vw,220px));background:linear-gradient(180deg,#34312C 0,#34312C calc(100% - clamp(160px,22vw,300px)),#4A4844 calc(100% - clamp(110px,15vw,200px)),#E9E6DE 100%)}
+.online{border-top:0}
+/* 메뉴 구성 제목: 은은한 불빛을 받은 듯 더 밝게 */
+#menu{background:linear-gradient(180deg,#3A3631 0,var(--paper) 420px)}
+#menu .sec-head h2{color:#FFF4E2}
+.contact{position:relative}
+.contact::before{content:"";position:absolute;inset:0 0 auto;height:clamp(90px,12vw,160px);background:linear-gradient(180deg,#1F1D1A,rgba(31,29,26,0));pointer-events:none}
+.contact > .wrap{position:relative;z-index:1}
+.menu-banner .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;padding-block:44px}
+.menu-banner h3{font-size:clamp(22px,2.8vw,30px)}
+.menu-banner p{color:rgba(244,243,238,.8);margin-top:6px;font-size:15px}
+.menu-banner .btn{background:#F4F3EE;color:#1D2125}
+
+/* 메뉴 구성 */
+.menu-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.mcat{display:grid;gap:14px;align-content:start}
+.mcat .ph{aspect-ratio:1/1}
+.mcat h3{font-size:22px}
+.mcat .tag{font-size:12px;color:var(--indigo);letter-spacing:.08em;font-weight:600}
+.mcat ul{margin:0;padding:0;list-style:none;font-size:15px;color:var(--ink-2)}
+.mcat li{padding:6px 0;border-bottom:1px solid var(--line)}
+.ops{margin-top:48px;padding:28px;background:var(--paper-2);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.ops h4{margin:0 0 6px;font-size:16px;font-weight:600}
+.ops p{font-size:14px;color:var(--ink-2)}
+@media (max-width:900px){.menu-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.ops{grid-template-columns:1fr}}
+
+/* 매장 */
+.stores{background:var(--paper-2)}
+.mi{all:unset;cursor:pointer;display:flex;justify-content:space-between;align-items:center;width:100%;gap:8px}
+.mi span{font-size:11px;color:var(--indigo);border:1px solid var(--line);border-radius:20px;padding:0 7px}
+.mi:hover{color:var(--ink)}.mi:focus-visible{outline:2px solid var(--indigo);outline-offset:2px}
+.mhint{margin-top:16px;font-size:13px;color:var(--ink-2)}
+.int-head{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:28px}
+.int-grid{display:grid;grid-template-columns:2fr 1fr 1fr;grid-template-rows:repeat(2,minmax(0,1fr));gap:10px;height:clamp(320px,38vw,460px)}
+.int-grid{grid-template-columns:2.2fr 1fr 1fr}.int-grid img{width:100%;height:100%;object-fit:cover}.int-grid .a{grid-row:span 2}
+@media (max-width:640px){.int-grid{grid-template-columns:1fr 1fr;height:auto;grid-template-rows:none}.int-grid img{aspect-ratio:4/3}.int-grid .a{grid-column:span 2;grid-row:auto}}
+.rlink{font-size:14px;font-weight:600;color:var(--indigo);text-decoration:none}.rlink:hover{text-decoration:underline}
+.dbtns{display:flex;gap:8px;flex-wrap:wrap}
+.store-cta{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;margin-bottom:64px;padding:28px;background:var(--paper-2);border-left:3px solid var(--seal)}
+.store-cta h2{font-size:clamp(22px,2.6vw,28px)}.store-cta p{color:var(--ink-2);margin-top:6px}
+.m-cta{display:none}
+@media (max-width:760px){.m-cta{display:flex;justify-content:center;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:35;padding:14px max(16px,env(safe-area-inset-right,0px)) calc(14px + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px));background:var(--ink);color:var(--paper);text-decoration:none;font-size:15px}
+ body{padding-bottom:64px}.review-toggle{bottom:calc(76px + env(safe-area-inset-bottom,0px))!important}}
+.lb{position:fixed;inset:0;z-index:60;background:rgba(15,17,19,.82);display:grid;place-items:center;padding:24px max(16px,env(safe-area-inset-left,0px))}
+.lb figure{margin:0;max-width:min(900px,100%);background:var(--paper);padding:12px;position:relative}
+.lb img{display:block;max-height:75vh;width:auto;max-width:100%;margin:0 auto}
+.lb figcaption{font-family:var(--f-display);font-size:20px;padding:10px 4px 2px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.lb-nav{display:flex;align-items:center;gap:8px;font-family:var(--f-body);font-size:14px;color:var(--ink-2);font-variant-numeric:tabular-nums}
+.lb-nav button{font:inherit;font-size:16px;width:44px;height:40px;background:transparent;border:1px solid var(--line);color:var(--ink);cursor:pointer}
+.gal{font-family:var(--f-body);cursor:pointer}
+.story-link{margin-top:28px;display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding:16px 20px;border:1px solid var(--line);text-decoration:none;color:var(--ink);transition:border-color .2s}
+.story-link:hover{border-color:var(--ink)}
+.sl-tag{font-size:12px;font-weight:600;color:var(--seal);letter-spacing:.06em}
+.story-link strong{font-family:var(--f-display);font-weight:400;font-size:20px}
+.sl-go{margin-left:auto;font-size:14px;color:var(--indigo);font-weight:600}
+.lb #lb-x{position:absolute;top:12px;right:12px;font:inherit;font-size:14px;padding:8px 14px;background:var(--ink);color:var(--paper);border:0;cursor:pointer}
+@keyframes rise{from{opacity:.35;transform:translateY(14px)}to{opacity:1;transform:none}}
+.in{animation:rise .7s ease-out both}
+.ul{text-decoration:underline;text-decoration-color:var(--seal);text-decoration-thickness:2px;text-underline-offset:4px}
+.btn.small{padding:8px 14px;font-size:14px;margin-top:14px}
+.steps svg{display:block;width:34px;height:34px;margin-bottom:10px;fill:none;stroke:var(--ink);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.photo{transition:transform .5s}.mcat:hover .photo,.fcard:hover .photo{transform:scale(1.03)}.mcat,.fcard{overflow:hidden}
+.photo{display:block;width:100%;max-width:100%;object-fit:cover;background:var(--paper-2)}
+.cap{font-size:12px;color:var(--ink-2);margin-top:8px}
+.online{background:var(--paper-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.online .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(28px,5vw,64px);align-items:center;padding-block:56px}
+.online img{aspect-ratio:1/1}
+.online h3{font-size:clamp(24px,3vw,32px);margin:8px 0 12px}
+.online p{color:var(--ink-2)}
+@media (max-width:760px){.online .wrap{grid-template-columns:1fr}}
+.dist{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(32px,6vw,72px);align-items:start;margin-bottom:64px}
+.dist h3{font-size:24px;margin-bottom:12px}
+.dist p{color:var(--ink-2);font-size:15px}
+.bars{display:grid;gap:10px}
+.bar{display:grid;grid-template-columns:4.5em minmax(0,1fr) 2.5em;align-items:center;gap:12px;font-size:15px}
+.bar i{display:block;height:10px;background:var(--line)}
+.bar i em{display:block;height:100%;background:var(--indigo)}
+.bar b{font-variant-numeric:tabular-nums;text-align:right;font-weight:600}
+.feature{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.fcard{background:var(--paper);display:grid;text-decoration:none;color:inherit;border:1px solid var(--line);transition:border-color .2s}
+.fcard:hover{border-color:var(--ink)}
+.fcard .ph{aspect-ratio:4/3;border:0;border-bottom:1px dashed var(--line)}
+.fcard .body{padding:20px 20px 22px;display:grid;gap:8px}
+.fcard h3{font-size:24px}
+.chips{display:flex;gap:6px;flex-wrap:wrap}
+.chip{font-size:12px;padding:2px 8px;border:1px solid var(--line);border-radius:20px;color:var(--ink-2)}
+.chip.on{border-color:var(--indigo);color:var(--indigo)}
+.fcard p{font-size:14px;color:var(--ink-2)}
+.fcard .more{font-size:14px;font-weight:600;color:var(--indigo);margin-top:4px}
+.all{margin-top:56px}
+.all h3{font-size:22px;margin-bottom:6px}
+.all > p{color:var(--ink-2);font-size:14px;margin-bottom:20px}
+.region{display:grid;grid-template-columns:7em minmax(0,1fr);gap:16px;padding:16px 0;border-top:1px solid var(--line)}
+.region h4{margin:0;font-family:var(--f-display);font-weight:400;font-size:19px}
+.region h4 small{display:block;font-family:var(--f-body);font-size:12px;color:var(--ink-2)}
+.slist{display:flex;flex-wrap:wrap;gap:8px}
+.slist a{font-size:14px;text-decoration:none;padding:6px 12px;background:var(--paper);border:1px solid var(--line);border-radius:2px}
+.slist a:hover{border-color:var(--ink)}
+.slist a.focus{border-color:var(--indigo);color:var(--indigo);font-weight:600}
+@media (max-width:900px){.feature{grid-template-columns:1fr}.dist{grid-template-columns:1fr}}
+@media (max-width:520px){.region{grid-template-columns:1fr;gap:8px}}
+
+/* 가맹 */
+.steps{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:0;border-top:1px solid var(--ink);counter-reset:s}
+.steps li{list-style:none;padding:20px 14px 0 0;counter-increment:s;font-size:15px}
+.steps li::before{content:counter(s,decimal-leading-zero);display:block;font-family:var(--f-display);font-size:26px;color:var(--indigo);margin-bottom:6px}
+.steps{padding:0;margin:0}
+@media (max-width:900px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.steps li{padding:16px 12px 12px 0;border-bottom:1px solid var(--line)}}
+.support{margin-top:56px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.support div{padding-top:16px;border-top:1px solid var(--line)}
+.support h4{margin:0 0 6px;font-size:16px;font-weight:600}
+.support p{font-size:14px;color:var(--ink-2)}
+@media (max-width:900px){.support{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:520px){.support{grid-template-columns:1fr}}
+.cost{margin-top:48px;padding:24px 28px;border:1px solid var(--line);display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.cost p{color:var(--ink-2);font-size:15px;max-width:40em}
+.contact{background:linear-gradient(90deg,var(--hero-shade) 38%,rgba(31,29,26,.72) 62%,rgba(31,29,26,.35)),url(img/hero.jpg) right 30%/cover no-repeat,var(--hero-shade);color:var(--hero-ink)}
+.contact .line{background:rgba(20,22,24,.62)}
+.contact .logo-c{height:46px;width:auto;margin-bottom:22px}
+@media (max-width:820px){.contact{background:linear-gradient(180deg,rgba(31,29,26,.78),var(--hero-shade) 70%),url(img/hero.jpg) center top/cover no-repeat,var(--hero-shade)}}
+.contact .wrap{padding-block:clamp(64px,9vw,100px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
+.contact h2{font-size:clamp(28px,4vw,40px)}
+.contact p{opacity:.75;margin-top:12px}
+.lines{display:grid;gap:14px}
+.line{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 18px;border:1px solid color-mix(in srgb,var(--paper) 25%,transparent);flex-wrap:wrap}
+.line small{display:block;font-size:12px;opacity:.65;letter-spacing:.08em}
+.line strong{font-size:clamp(18px,2.4vw,22px);font-weight:500;font-variant-numeric:tabular-nums;word-break:break-all;user-select:all}
+.line button{font:inherit;font-size:13px;padding:6px 12px;background:transparent;color:var(--paper);border:1px solid color-mix(in srgb,var(--paper) 40%,transparent);border-radius:2px;cursor:pointer}
+@media (max-width:820px){.contact .wrap{grid-template-columns:1fr}}
+
+footer{padding-block:40px;font-size:13px;color:var(--ink-2);border-top:1px solid var(--line)}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+footer .links{display:flex;gap:16px;flex-wrap:wrap}
+
+/* 매장 상세 */
+.detail-hero .ph{aspect-ratio:21/9;border-left:0;border-right:0}
+@media (max-width:640px){.detail-hero .ph{aspect-ratio:4/3}}
+.back{display:inline-block;margin:24px 0 8px;font-size:14px;text-decoration:none;color:var(--ink-2)}
+.dhead{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;padding-bottom:28px;border-bottom:1px solid var(--line)}
+.dhead h1{font-size:clamp(32px,5vw,52px)}
+.dgrid{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:clamp(32px,5vw,64px);padding-block:48px}
+.dgrid h2{font-size:24px;margin-bottom:14px}
+.dgrid .about p{color:var(--ink-2);max-width:36em}
+.info{display:grid;gap:0;font-size:15px;align-content:start}
+.info div{display:grid;grid-template-columns:5em minmax(0,1fr);gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
+.info dt{color:var(--ink-2)}
+.info dd{margin:0}
+.news{display:grid;gap:0;margin-top:40px}
+.news article{display:grid;grid-template-columns:8em minmax(0,1fr);gap:20px;padding:20px 0;border-top:1px solid var(--line)}
+.news time{font-size:14px;color:var(--ink-2);font-variant-numeric:tabular-nums}
+.news h3{font-family:var(--f-body);font-weight:600;font-size:16px;margin-bottom:4px}
+.news p{font-size:14px;color:var(--ink-2)}
+.gallery{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:20px}
+.gallery .ph{aspect-ratio:1/1}
+@media (max-width:820px){.dgrid{grid-template-columns:1fr}.gallery{grid-template-columns:repeat(2,minmax(0,1fr))}.news article{grid-template-columns:1fr;gap:4px}}
+
+.review-toggle{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:40;font:inherit;font-size:13px;padding:10px 14px;background:var(--todo-bg);color:var(--todo);border:1px solid var(--todo);border-radius:2px;cursor:pointer}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+</style>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top" data-nav="top"><img class="logo-d" src="img/logo.png" alt="名家 진송추어탕"><img class="logo-l" src="img/logo-light.png" alt="名家 진송추어탕"></a>
+    <nav class="menu" aria-label="주요 메뉴">
+      <a href="#brand" data-nav="brand">브랜드</a>
+      <a href="#menu" data-nav="menu">메뉴 구성</a>
+      <a href="#stores" data-nav="stores">매장</a>
+      <a href="#franchise" data-nav="franchise" class="cta">가맹 상담</a>
+    </nav>
+  </div>
+</header>
+
+<main id="view-main">
+  <section class="hero" id="top" aria-label="메인">
+    <div class="slides" aria-roledescription="carousel" aria-label="진송추어탕 대표 이미지">
+      <div class="slide on" style="background-image:url(img/slide-1.jpg)" role="img" aria-label="진송추어탕 한 그릇과 반찬 상차림"></div>
+      <div class="slide" style="background-image:url(img/hero2.jpg)" role="img" aria-label="나무 식탁 위 진송추어탕 상차림"></div>
+      <div class="slide" style="background-image:url(img/hero.jpg)" role="img" aria-label="뚝배기에 담긴 진송추어탕"></div>
+      <div class="dots"><button type="button" aria-label="첫 번째 이미지" aria-current="true"></button><button type="button" aria-label="두 번째 이미지"></button><button type="button" aria-label="세 번째 이미지"></button></div>
+    </div>
+    <div class="wrap">
+      <p class="eyebrow" style="color:rgba(244,243,238,.7)">맛 · 건강 · 자연을 담은 · SINCE 2015</p>
+      <h1>양산의 한 그릇에서<br>열일곱 개의 매장으로</h1>
+      <p class="lead">2015년 양산 본점에서 시작한 진송추어탕은 지금 부산·울산·경남·경북 7개 지역에서 17개 매장을 운영하고 있습니다.</p>
+      <div class="actions">
+        <a class="btn solid" href="#franchise" data-nav="franchise">가맹 상담 안내</a>
+        <a class="btn line" href="#stores" data-nav="stores">매장 둘러보기</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="facts" aria-label="진송추어탕 현황">
+    <div class="wrap">
+      <div class="fact"><b>2015</b><span>창업 연도</span></div>
+      <div class="fact"><b data-count="17">17</b><span>운영 매장 · 본점 1, 지점 16</span></div>
+      <div class="fact"><b data-count="7">7</b><span>운영 지역 (시·군 기준)</span></div>
+      <div class="fact"><b data-count="6">6</b><span>부산 매장 수</span></div>
+    </div>
+  </div>
+
+  <section class="film" aria-label="진송추어탕 브랜드 영상">
+    <div class="wrap">
+      <div class="vid ph" role="img" aria-label="브랜드 영상 자리">
+        <!-- 영상 완성 후 아래로 교체: <video autoplay muted loop playsinline preload="metadata" poster="img/slide-2.jpg"><source src="video/main.mp4" type="video/mp4"></video> -->
+        메인 영상 자리<br>16:9 · 무음 반복 재생 · 완성되면 이 칸에 넣습니다
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="brand">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">브랜드</p>
+        <h2>한 그릇을 끓이는 방식은 그대로, 매장은 넓게</h2>
+      </div>
+      <div class="story">
+        <figure style="margin:0"><img class="photo" src="img/hq-sign.jpg" alt="진송추어탕 본점 간판 야경" style="aspect-ratio:4/5"><figcaption class="cap">양산 북정본점</figcaption></figure>
+        <div class="text">
+          <blockquote>가족의 밥상을 차리던 어머니의 마음으로<br>손님의 한 그릇을 끓입니다.</blockquote>
+          <p>진송추어탕은 2015년 경남 양산에서 문을 열었습니다. 본점에서 다듬은 맛과 운영 방식을 그대로 옮겨, 지금은 부산과 울산, 경남과 경북에서 17개 매장이 같은 한 그릇을 냅니다.</p>
+          <p>가맹을 검토하시는 분께 필요한 것은 긴 이야기보다 실제 매장의 모습이라고 생각합니다. 아래에서 메뉴 구성과 매장별 운영 모습을 확인해 보세요.</p>
+        </div>
+      </div>
+      <div class="principles">
+        <div><h3>재료</h3><p>국내산 미꾸라지로 끓입니다. 원산지는 매장 메뉴판에 표시합니다.</p></div>
+        <div><h3>조리</h3><p>매일 새벽, 가마솥에서 끓여냅니다.</p></div>
+        <div><h3>운영</h3><p>본점에서 검증한 레시피와 운영 기준을 전 매장에 같은 방식으로 적용합니다.</p></div>
+      </div>
+      <a class="story-link" href="https://blog.naver.com/jinsong1995/224494545704" target="_blank" rel="noopener">
+        <span class="sl-tag">진송 이야기</span><strong>가을 무청 이야기</strong><span class="sl-go">블로그에서 읽기 →</span>
+      </a>
+    </div>
+  </section>
+
+  <div class="menu-banner">
+    <div class="wrap">
+      <div>
+        <h3>추어탕 중심의 단순한 메뉴 구성</h3>
+        <p>어떤 메뉴로 매장을 운영하는지, 구성과 운영 관점에서 정리했습니다.</p>
+      </div>
+      <a class="btn" href="#menu" data-nav="menu">메뉴 구성 보기 →</a>
+    </div>
+  </div>
+
+  <section class="block" id="menu">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">메뉴 구성</p>
+        <h2>주력은 추어탕, 곁들임은 간결하게</h2>
+        <p>메뉴 수를 추어탕 중심으로 좁혀 손님은 고르기 쉽고, 매장은 준비와 관리가 수월합니다.</p>
+      </div>
+      <div class="menu-grid">
+        <div class="mcat"><img class="photo" src="img/chueotang.jpg" alt="진송추어탕 한 그릇" style="aspect-ratio:1/1"><p class="tag">주력</p><h3>추어탕 5종</h3>
+          <ul><li><button type="button" class="mi" data-img="img/chueotang.jpg">진송추어탕<span aria-hidden="true">사진</span></button></li><li><button type="button" class="mi" data-img="img/m-eolkeun.jpg">얼큰이추어탕<span aria-hidden="true">사진</span></button></li><li><button type="button" class="mi" data-img="img/m-sujebi.jpg">수제비추어탕<span aria-hidden="true">사진</span></button></li><li><button type="button" class="mi" data-img="img/m-ureong.jpg">우렁이추어탕<span aria-hidden="true">사진</span></button></li><li><button type="button" class="mi" data-img="img/m-tong.jpg">통추어탕<span aria-hidden="true">사진</span></button></li></ul></div>
+        <div class="mcat"><img class="photo" src="img/twigim.jpg" alt="추어튀김" style="aspect-ratio:1/1"><p class="tag">곁들임</p><h3>튀김·만두</h3>
+          <ul><li><button type="button" class="mi" data-img="img/m-twigim.jpg">추어튀김<span aria-hidden="true">사진</span></button></li><li><button type="button" class="mi" data-img="img/m-gochu.jpg">고추만두<span aria-hidden="true">사진</span></button></li><li><button type="button" class="mi" data-img="img/m-mul.jpg">진송물만두<span aria-hidden="true">사진</span></button></li></ul></div>
+        <div class="mcat"><img class="photo" src="img/donkatsu.jpg" alt="진송돈가스" style="aspect-ratio:1/1"><p class="tag">식사 확장</p><h3>돈가스</h3>
+          <ul><li><button type="button" class="mi" data-img="img/donkatsu.jpg">진송돈가스<span aria-hidden="true">사진</span></button></li><li>치즈돈가스</li></ul></div>
+        <div class="mcat"><img class="photo" src="img/fish-set.jpg" alt="생선구이와 추어탕 상차림" style="aspect-ratio:1/1"><p class="tag">정식</p><h3>생선구이</h3>
+          <ul><li><button type="button" class="mi" data-img="img/fish-set.jpg">생선구이정식<span aria-hidden="true">사진</span></button></li><li><button type="button" class="mi" data-img="img/m-godeungeo.jpg">고등어구이<span aria-hidden="true">사진</span></button></li><li><button type="button" class="mi" data-img="img/m-jeogeo.jpg">적어구이<span aria-hidden="true">사진</span></button></li><li><button type="button" class="mi" data-img="img/m-gajami.jpg">가자미구이<span aria-hidden="true">사진</span></button></li></ul></div>
+      </div>
+      <p class="mhint">메뉴 이름을 누르면 사진을 크게 볼 수 있습니다.</p>
+      <div class="ops">
+        <div id="ops-supply"><h4>본사 공급</h4><p>규격화된 진송 양념 3종(베이스 | I번 | II번)을 공급하여 맛의 일정함을 고수합니다.</p><button type="button" class="btn ink small gal" data-gallery="yang">진송 양념 알아보기 →</button></div>
+        <div><h4>주방 운영</h4><p>필요 인원, 조리 동선 등의 매장 운영 노하우 교육과 차분한 <span class="ul">매장 인테리어</span>를 위해 적극 협조합니다.</p><a class="btn ink small" href="#interior">인테리어 톤 알아보기 →</a></div>
+        <div><h4>전 메뉴 포장</h4><p>모든 메뉴를 포장할 수 있어 홀 매출과 함께 포장 수요까지 받습니다.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block interior" id="interior" aria-label="매장 인테리어">
+    <div class="wrap">
+      <div class="int-head">
+        <div class="sec-head" style="margin:0">
+          <p class="eyebrow">인테리어</p>
+          <h2>나무와 기와, 차분한 한식 공간</h2>
+          <p>원목과 격자, 기와 장식으로 정갈하게 꾸몄습니다. 공간의 분위기는 가까운 매장에서 직접 확인해 보세요.</p>
+        </div>
+        <a class="btn ghost" href="#stores">가까운 매장 찾기 →</a>
+      </div>
+      <div class="int-grid">
+        <img class="photo a" src="img/int-main.jpg" alt="원목 서까래와 기와 장식이 있는 진송추어탕 매장 홀">
+        <img class="photo" src="img/int-hall.jpg" alt="진송추어탕 매장 홀">
+        <img class="photo" src="img/int-1.jpg" alt="원목 격자 칸막이">
+        <img class="photo" src="img/int-2.jpg" alt="격자 장식과 서예 글씨">
+        <img class="photo" src="img/int-3.jpg" alt="기와 장식과 진송추어탕 로고 벽">
+      </div>
+    </div>
+  </section>
+
+  <section class="block stores" id="stores">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">매장</p>
+        <h2>관공서 옆에서, 병원 안에서, 동네 골목에서</h2>
+        <p>입지가 달라도 같은 방식으로 운영됩니다. 매장마다의 모습과 운영 소식을 전합니다.</p>
+      </div>
+
+      <div class="dist">
+        <div>
+          <img class="photo" src="img/store-day.jpg" alt="진송추어탕 매장 외관" style="aspect-ratio:4/3;margin-bottom:12px"><p class="cap" style="margin:0 0 6px">양산 북정본점 · 경남 양산시 중앙로 293-1 (북정동)</p><p style="margin:0 0 20px"><a class="rlink" href="https://map.naver.com/p/search/%EC%A7%84%EC%86%A1%EC%B6%94%EC%96%B4%ED%83%95/place/652288504?c=15.00,0,0,0,dh&amp;placePath=%2Freview%3Fbk_query%3D%EC%A7%84%EC%86%A1%EC%B6%94%EC%96%B4%ED%83%95%26entry%3Dpll%26fromPanelNum%3D2%26locale%3Dko%26searchText%3D%EC%A7%84%EC%86%A1%EC%B6%94%EC%96%B4%ED%83%95%26svcName%3Dmap_pcv5%26type%3DphotoView" target="_blank" rel="noopener">북정본점 방문자·블로그 리뷰 보기 →</a></p>
+          <h3>17개 매장, 7개 지역</h3>
+          <p>양산 본점에서 시작해 부산과 경남을 중심으로, 울산과 경북까지 매장이 이어져 있습니다.</p>
+        </div>
+        <div class="bars" aria-label="지역별 매장 수">
+          <div class="bar"><span>부산</span><i><em style="width:100%"></em></i><b>6</b></div>
+          <div class="bar"><span>양산</span><i><em style="width:100%"></em></i><b>6</b></div>
+          <div class="bar"><span>김해</span><i><em style="width:16.7%"></em></i><b>1</b></div>
+          <div class="bar"><span>밀양</span><i><em style="width:16.7%"></em></i><b>1</b></div>
+          <div class="bar"><span>울산</span><i><em style="width:16.7%"></em></i><b>1</b></div>
+          <div class="bar"><span>김천</span><i><em style="width:16.7%"></em></i><b>1</b></div>
+          <div class="bar"><span>경주</span><i><em style="width:16.7%"></em></i><b>1</b></div>
+        </div>
+      </div>
+
+      <div class="feature">
+        <a class="fcard" href="#store-geumjeong">
+          <div class="ph" role="img" aria-label="사진 자리">사진 자리<br>금정구청점 외관</div>
+          <div class="body"><div class="chips"><span class="chip on">부산 금정구</span><span class="chip">구청 인근</span></div>
+            <h3>금정구청점</h3><p>관공서 손님부터 인근 주민까지, 가장 다양한 손님을 맞는 매장. 서비스로 이름났습니다.</p><span class="more">매장 이야기 보기 →</span></div>
+        </a>
+        <a class="fcard" href="#store-cityhall">
+          <div class="ph" role="img" aria-label="사진 자리">사진 자리<br>부산시청점 외관</div>
+          <div class="body"><div class="chips"><span class="chip on">부산 연제구</span><span class="chip">시청 인근</span></div>
+            <h3>부산시청점</h3><p>부산시청 인근 매장. 규모에 비해 높은 성과와 가장 고른 품질을 보여 줍니다.</p><span class="more">매장 이야기 보기 →</span></div>
+        </a>
+        <a class="fcard" href="#store-jurye">
+          <div class="ph" role="img" aria-label="사진 자리">사진 자리<br>주례점 외관</div>
+          <div class="body"><div class="chips"><span class="chip on">부산 사상구</span><span class="chip">병원 내 매장</span></div>
+            <h3>주례점</h3><p>좋은삼선병원 별관동에 자리한 매장으로, 병원 방문객과 인근 직장인이 즐겨 찾습니다.</p><span class="more">매장 이야기 보기 →</span></div>
+        </a>
+      </div>
+
+      <div class="all">
+        <h3>전체 매장</h3>
+        <p>강조 표시된 매장은 상세 소개가 있습니다. 다른 매장도 차례로 소개를 더할 예정입니다.</p>
+        <div class="region"><h4>부산<small>6개 매장</small></h4><div class="slist">
+          <a class="focus" href="#store-geumjeong">금정구청점</a><a class="focus" href="#store-cityhall">부산시청점</a><a class="focus" href="#store-jurye">주례점</a>
+          <a href="https://map.naver.com/p/search/%EC%A7%84%EC%86%A1%EC%B6%94%EC%96%B4%ED%83%95%20%EB%B2%95%EC%9B%90%EC%A0%90" target="_blank" rel="noopener">법원점 · 연제구</a>
+          <a href="https://map.naver.com/p/search/%EC%A7%84%EC%86%A1%EC%B6%94%EC%96%B4%ED%83%95%20%EC%82%AC%EC%83%81%EC%A0%90" target="_blank" rel="noopener">사상점</a>
+          <a href="https://map.naver.com/p/search/%EC%A7%84%EC%86%A1%EC%B6%94%EC%96%B4%ED%83%95%20%EC%A0%95%EA%B4%80%EC%A0%90" target="_blank" rel="noopener">정관점 · 기장군</a></div></div>
+        <div class="region"><h4>양산<small>6개 매장</small></h4><div class="slist">
+          <a href="https://map.naver.com/p/search/%EC%96%91%EC%82%B0%20%EC%B6%94%EC%96%B4%ED%83%95/place/652288504" target="_blank" rel="noopener">북정본점</a>
+          <a href="https://map.naver.com/p/search/%EC%A7%84%EC%86%A1%EC%B6%94%EC%96%B4%ED%83%95%20%EC%96%91%EC%82%B0%EA%B2%BD%EC%B0%B0%EC%84%9C%EC%A0%90" target="_blank" rel="noopener">양산경찰서점</a>
+          <a href="https://map.naver.com/p/search/%EC%A7%84%EC%86%A1%EC%B6%94%EC%96%B4%ED%83%95%20%EB%8D%95%EA%B3%84%EC%A0%90" target="_blank" rel="noopener">덕계점</a>
+          <a href="https://map.naver.com/p/search/%EC%A7%84%EC%86%A1%EC%B6%94%EC%96%B4%ED%83%95%20%EC%84%9D%EC%82%B0%EC%A0%90" target="_blank" rel="noopener">석산점</a>
+          <a href="https://map.naver.com/p/search/%EC%A7%84%EC%86%A1%EC%B6%94%EC%96%B4%ED%83%95%20%EC%A6%9D%EC%82%B0%EC%A0%90" target="_blank" rel="noopener">증산점</a>
+          <a href="https://map.naver.com/p/search/%EC%A7%84%EC%86%A1%EC%B6%94%EC%96%B4%ED%83%95%20%EC%83%81%EB%B6%81%EC%A0%90" target="_blank" rel="noopener">상북점</a></div></div>
+        <div class="region"><h4>경남<small>2개 매장</small></h4><div class="slist">
+          <a href="https://map.naver.com/p/search/%EC%A7%84%EC%86%A1%EC%B6%94%EC%96%B4%ED%83%95%20%EA%B9%80%ED%95%B4%EC%A0%90" target="_blank" rel="noopener">김해점</a>
+          <a href="https://map.naver.com/p/search/%EC%A7%84%EC%86%A1%EC%B6%94%EC%96%B4%ED%83%95%20%EB%B0%80%EC%96%91%EC%A0%90" target="_blank" rel="noopener">밀양점</a></div></div>
+        <div class="region"><h4>울산<small>1개 매장</small></h4><div class="slist">
+          <a href="https://map.naver.com/p/search/%EC%A7%84%EC%86%A1%EC%B6%94%EC%96%B4%ED%83%95%20%EC%98%A8%EC%96%91%EC%A0%90" target="_blank" rel="noopener">울산 온양점</a></div></div>
+        <div class="region"><h4>경북<small>2개 매장</small></h4><div class="slist">
+          <a href="https://map.naver.com/p/search/%EC%A7%84%EC%86%A1%EC%B6%94%EC%96%B4%ED%83%95%20%EA%B9%80%EC%B2%9C%EC%A0%90" target="_blank" rel="noopener">김천점</a>
+          <a href="https://map.naver.com/p/search/%EC%A7%84%EC%86%A1%EC%B6%94%EC%96%B4%ED%83%95%20%EA%B2%BD%EC%A3%BC%EC%9A%A9%ED%99%A9%EC%A0%90" target="_blank" rel="noopener">경주용황점</a></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="online" aria-label="온라인 판매">
+    <div class="wrap">
+      <img class="photo" src="img/product.jpg" alt="진송추어탕 냉동 제품 구성">
+      <div>
+        <p class="eyebrow">집에서 만나는 진송</p>
+        <h3>매장의 한 그릇을 냉동으로</h3>
+        <p>진송추어탕을 600g 냉동 팩으로 만들었습니다. 이제 쿠팡에서도 만나실 수 있습니다.</p>
+        <p style="margin-top:20px"><a class="btn ink" href="https://www.coupang.com/vp/products/9842405953" target="_blank" rel="noopener">쿠팡에서 보기 →</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="franchise">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">가맹 안내</p>
+        <h2>상담부터 오픈 이후까지,<br>본사가 함께합니다</h2>
+        <p>개설 절차와 본사 지원 내용을 안내합니다. 자세한 조건은 상담에서 설명드립니다.</p>
+      </div>
+      <ol class="steps" aria-label="가맹 개설 절차">
+        <li><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 7h22v14H14l-6 5v-5H5z"/><path d="M10 12h12M10 16h8"/></svg>가맹 상담</li><li><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 28s-8-8.5-8-14a8 8 0 0 1 16 0c0 5.5-8 14-8 14z"/><circle cx="16" cy="14" r="3"/></svg>상권·입지 상담</li><li><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M8 4h12l5 5v19H8z"/><path d="M20 4v5h5M12 15h9M12 19h9M12 23h5"/></svg>매장 계약 및 가맹 계약</li><li><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 27h22M7 27V14l9-7 9 7v13"/><path d="M13 27v-7h6v7"/></svg>인테리어 공사</li><li><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M9 13a7 7 0 1 1 14 0v3H9z"/><path d="M10 16v8h12v-8M13 20h6"/></svg>오픈 교육</li><li><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 12l3-6h18l3 6"/><path d="M4 12a3 3 0 0 0 6 0 3 3 0 0 0 6 0 3 3 0 0 0 6 0 3 3 0 0 0 6 0"/><path d="M6 15v12h20V15M13 27v-7h6v7"/></svg>매장 오픈</li><li><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 15l6-6 5 3 3-2 5 3 5 2"/><path d="M10 9l-6 6 8 8 3-3 3 3 3-3 3 2 4-4"/><path d="M15 20l3-3"/></svg>운영 지원</li>
+      </ol>
+      
+      <div class="support">
+        <div><h4>메뉴·레시피</h4><p>본점에서 검증한 레시피와 조리 기준을 전수합니다.</p></div>
+        <div><h4>인테리어</h4><p>브랜드 분위기를 살린 매장 공사를 지원합니다.</p></div>
+        <div><h4>교육·오픈</h4><p>오픈 전 조리와 운영 교육을 진행합니다.</p></div>
+        <div><h4>운영 관리</h4><p>오픈 이후 매장 운영과 홍보를 함께 관리합니다.</p></div>
+      </div>
+      <div class="cost">
+        <p><strong style="color:var(--ink)">개설 비용과 운영 정보</strong><br>가맹비, 인테리어 비용 등 개설 비용과 매장 운영 정보는 상담 시 정보공개서를 기준으로 안내해 드립니다.</p>
+        <a class="btn ink" href="#contact" data-nav="contact">상담 연락처 보기</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact" aria-label="가맹 상담 연락처">
+    <div class="wrap">
+      <div>
+        <img class="logo-c" src="img/logo-light.png" alt="진송추어탕"><p class="eyebrow" style="color:rgba(244,243,238,.7)">가맹 상담</p>
+        <h2>매장을 열 자리가 있다면<br>먼저 이야기해 주세요</h2>
+        <p>전화나 메일로 문의하시면 담당자가 연락드립니다.</p>
+      </div>
+      <div class="lines">
+        <div class="line"><div><small>가맹 상담 전화</small><strong>055-387-1995</strong></div><button type="button" data-copy="055-387-1995">복사</button></div>
+        <div class="line"><div><small>보조 번호</small><strong>055-366-1995</strong></div><button type="button" data-copy="055-366-1995">복사</button></div>
+        <div class="line"><div><small>이메일</small><strong>woorimfc@gmail.com</strong></div><button type="button" data-copy="woorimfc@gmail.com">복사</button></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<main id="view-store" hidden></main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <p><img class="logo-d" src="img/logo.png" alt="진송추어탕" style="height:32px;width:auto;margin-bottom:8px"><img class="logo-l" src="img/logo-light.png" alt="진송추어탕" style="height:32px;width:auto;margin-bottom:8px">가맹 상담 055-387-1995 · woorimfc@gmail.com</p>
+      <p>상호 진송추어탕 · 대표 김병주 · 본사 경남 양산시 신기강변3길 36, 201호 (신기동)</p>
+    </div>
+    <div class="links"><a href="https://www.instagram.com/jinsong.ysb/" target="_blank" rel="noopener">인스타그램</a><a href="https://blog.naver.com/jinsong1995" target="_blank" rel="noopener">블로그</a><a href="https://map.naver.com/p/search/%EC%96%91%EC%82%B0%20%EC%B6%94%EC%96%B4%ED%83%95/place/652288504" target="_blank" rel="noopener">네이버 플레이스</a></div>
+  </div>
+</footer>
+
+<a class="m-cta" href="tel:0553871995">가맹 상담 전화 <b>055-387-1995</b></a>
+<div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="메뉴 사진">
+  <figure><img id="lb-img" alt=""><figcaption><span id="lb-cap"></span><span class="lb-nav" id="lb-nav" hidden><button type="button" id="lb-prev" aria-label="이전 사진">←</button><span id="lb-count"></span><button type="button" id="lb-next" aria-label="다음 사진">→</button></span></figcaption><button type="button" id="lb-x">닫기</button></figure>
+</div>
+<button type="button" class="review-toggle" id="review-toggle" aria-pressed="true">검토 표시 끄기</button>
+
+<template id="store-tpl">
+  <div class="detail-hero"><div class="ph" role="img" aria-label="사진 자리" data-f="hero"></div></div>
+  <div class="wrap">
+    <a class="back" href="#stores" data-nav="stores">← 전체 매장</a>
+    <div class="dhead">
+      <div><div class="chips" data-f="chips"></div><h1 data-f="name"></h1></div>
+      <div class="dbtns"><a class="btn ghost" data-f="map" target="_blank" rel="noopener">네이버 지도에서 보기</a><a class="btn ghost" data-f="review" target="_blank" rel="noopener">방문자·블로그 리뷰</a></div>
+    </div>
+    <div class="dgrid">
+      <div class="about">
+        <h2>매장 이야기</h2>
+        <p data-f="about"></p>
+        <div class="news" data-f="news"></div>
+        <h2 style="margin-top:48px">매장 모습</h2>
+        <div class="gallery">
+          <div class="ph" role="img" aria-label="사진 자리">외관</div><div class="ph" role="img" aria-label="사진 자리">내부 홀</div>
+          <div class="ph" role="img" aria-label="사진 자리">대표 메뉴</div><div class="ph" role="img" aria-label="사진 자리">주방·조리</div>
+        </div>
+      </div>
+      <dl class="info" data-f="info"></dl>
+    </div>
+  </div>
+  <div class="wrap"><div class="store-cta">
+    <div><h2>이 매장처럼, 진송을 열고 싶다면</h2><p>입지와 상권부터 함께 살펴보고 안내해 드립니다.</p></div>
+    <a class="btn ink" href="#contact">가맹 상담 연락처 보기 →</a>
+  </div></div>
+</template>
+
+<script>
+(function(){
+  const T = '<span class="todo">작성</span>';
+  const map = q => 'https://map.naver.com/p/search/' + encodeURIComponent('진송추어탕 ' + q);
+  const stores = {
+    'store-cityhall': {
+      name:'부산시청점', chips:[['부산 연제구',1],['시청 인근',0]], map:'https://map.naver.com/p/entry/place/687291248', review:'https://map.naver.com/p/entry/place/687291248?placePath=%2Freview',
+      about:'부산시청 인근에 자리한 매장입니다. 매장 규모에 비해 높은 성과를 내고 있으며, 전 매장 가운데 맛과 서비스의 품질이 가장 고르게 유지되는 곳으로 꼽힙니다. 점심시간 직장인과 시청 방문객의 식사를 책임집니다.',
+      info:[['주소','부산 연제구 시청로 12'],['영업시간','09:00–21:00 · 브레이크타임 15:00–16:00 (주말·공휴일은 브레이크타임 없음)'],['전화','051-852-2992']]
+    },
+    'store-geumjeong': {
+      name:'금정구청점', chips:[['부산 금정구',1],['구청 인근',0]], map:'https://map.naver.com/p/entry/place/1489194600', review:'https://map.naver.com/p/entry/place/1489194600?placePath=%2Freview',
+      about:'구청을 찾는 관공서 손님부터 오랜 단골 주민까지, 진송 매장 가운데 가장 다양한 손님을 맞는 곳입니다. 누구에게나 한결같은 응대로 서비스 품질이 좋기로 이름난 매장입니다.',
+      info:[['주소','부산 금정구 중앙대로1763번길 19'],['영업시간','09:00–20:00'],['전화','0507-1308-2218']]
+    },
+    'store-jurye': { review:'https://map.naver.com/p/entry/place/2004518184?placePath=%2Freview',
+      name:'주례점', chips:[['부산 사상구',1],['병원 내 매장',0]], map:'https://map.naver.com/p/entry/place/2004518184',
+      about:'좋은삼선병원 별관동에 자리한 매장입니다. 주소상 지하 1층이지만 가야대로 인도에서 바로 들어올 수 있고, 병원 지하 주차장과도 연결됩니다. 병원 방문객과 인근 직장인의 든든한 한 끼를 책임집니다.',
+      info:[['주소','부산광역시 사상구 가야대로 326, 별관동 지하 1층 (좋은삼선병원)'],['영업시간','09:00–20:00'],['전화','051-957-8333'],['주차','좋은삼선병원 지하 주차장, 1시간 무료']]
+    }
+  };
+  const sampleNews = '<article><time>예시</time><div><h3>운영 소식 제목</h3><p>신메뉴, 리뉴얼, 계절 행사 같은 매장 소식을 사진과 함께 올립니다. 인스타그램 게시물을 옮겨 쓰는 방식이면 부담이 적습니다.</p></div></article>'
+    + '<article><time>예시</time><div><h3>운영 소식 제목</h3><p>최근 소식이 위로 오도록 쌓고, 최근 3~6개를 보여 줍니다.</p></div></article>';
+
+  const main = document.getElementById('view-main');
+  const sv = document.getElementById('view-store');
+  const tpl = document.getElementById('store-tpl');
+
+  function renderStore(id){
+    const s = stores[id];
+    const node = tpl.content.cloneNode(true);
+    node.querySelector('[data-f=hero]').innerHTML = '사진 자리<br>' + s.name + ' 대표 사진 (가로형)';
+    node.querySelector('[data-f=name]').textContent = s.name;
+    node.querySelector('[data-f=chips]').innerHTML = s.chips.map(c => '<span class="chip' + (c[1]?' on':'') + '">' + c[0] + '</span>').join('');
+    node.querySelector('[data-f=map]').href = s.map;
+    const rv = node.querySelector('[data-f=review]');
+    if (s.review) rv.href = s.review; else rv.outerHTML = '<span class="todo">리뷰 링크용 플레이스 주소 필요</span>';
+    node.querySelector('[data-f=about]').innerHTML = s.about;
+    node.querySelector('[data-f=news]').innerHTML = '<h2 style="margin-bottom:0">운영 소식</h2>' + sampleNews;
+    node.querySelector('[data-f=info]').innerHTML = s.info.map(r => '<div><dt>' + r[0] + '</dt><dd>' + r[1] + '</dd></div>').join('');
+    sv.replaceChildren(node);
+  }
+
+  function route(){
+    const h = location.hash.replace('#','');
+    if (stores[h]) {
+      renderStore(h); main.hidden = true; sv.hidden = false;
+      window.scrollTo({top:0, behavior:'auto'});
+    } else {
+      const wasStore = main.hidden;
+      sv.hidden = true; main.hidden = false;
+      const el = h && document.getElementById(h);
+      if (el && wasStore) requestAnimationFrame(() => el.scrollIntoView());
+    }
+  }
+  window.addEventListener('hashchange', route);
+  route();
+
+  document.addEventListener('click', e => {
+    const b = e.target.closest('[data-copy]');
+    if (!b) return;
+    const v = b.getAttribute('data-copy');
+    const done = () => { const t = b.textContent; b.textContent = '복사됨'; setTimeout(() => b.textContent = t, 1500); };
+    try {
+      navigator.clipboard.writeText(v).then(done, () => selectNear(b));
+    } catch(_) { selectNear(b); }
+  });
+  function selectNear(b){
+    const s = b.parentElement.querySelector('strong');
+    const r = document.createRange(); r.selectNodeContents(s);
+    const sel = getSelection(); sel.removeAllRanges(); sel.addRange(r);
+  }
+
+  const lb=document.getElementById('lb'), lbi=document.getElementById('lb-img'), lbc=document.getElementById('lb-cap');
+  let lastBtn=null, gal=[], gi=0;
+  const GALS={yang:[['img/y-all.jpg','진송 양념 3종 · 베이스 · 1번 · 2번'],['img/y-base.jpg','진송 양념 · 베이스'],['img/y-1.jpg','진송 양념 · 1번'],['img/y-2.jpg','진송 양념 · 2번'],['img/y-all2.jpg','진송 양념 3종']]};
+  const nav=document.getElementById('lb-nav'), cnt=document.getElementById('lb-count');
+  const draw=()=>{ const [src,cap]=gal[gi]; lbi.src=src; lbi.alt=cap; lbc.textContent=cap; nav.hidden=gal.length<2; cnt.textContent=(gi+1)+' / '+gal.length; };
+  const openLb=(items,btn)=>{ gal=items; gi=0; lastBtn=btn; draw(); lb.hidden=false; document.getElementById('lb-x').focus(); };
+  document.addEventListener('click', e=>{
+    const m=e.target.closest('.mi'); if(m){ openLb([[m.dataset.img,m.firstChild.textContent.trim()]],m); return; }
+    const g=e.target.closest('.gal'); if(g && GALS[g.dataset.gallery]) openLb(GALS[g.dataset.gallery],g);
+  });
+  document.getElementById('lb-prev').addEventListener('click',()=>{ gi=(gi-1+gal.length)%gal.length; draw(); });
+  document.getElementById('lb-next').addEventListener('click',()=>{ gi=(gi+1)%gal.length; draw(); });
+  document.addEventListener('keydown', e=>{ if(lb.hidden||gal.length<2) return; if(e.key==='ArrowRight'){gi=(gi+1)%gal.length;draw();} if(e.key==='ArrowLeft'){gi=(gi-1+gal.length)%gal.length;draw();} });
+  const closeLb=()=>{ if(lb.hidden) return; lb.hidden=true; lbi.removeAttribute('src'); if(lastBtn) lastBtn.focus(); };
+  document.getElementById('lb-x').addEventListener('click', closeLb);
+  lb.addEventListener('click', e=>{ if(e.target===lb) closeLb(); });
+  document.addEventListener('keydown', e=>{ if(e.key==='Escape') closeLb(); });
+
+  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (!still && 'IntersectionObserver' in window) {
+    const countIO = new IntersectionObserver(es=>{ es.forEach(en=>{ if(!en.isIntersecting) return; countIO.unobserve(en.target);
+      const el=en.target, n=+el.dataset.count, t0=performance.now();
+      const step=t=>{ const p=Math.min(1,(t-t0)/900); el.textContent=Math.round(n*(1-Math.pow(1-p,3))); if(p<1) requestAnimationFrame(step); };
+      requestAnimationFrame(step); }); }, {threshold:.6});
+    document.querySelectorAll('[data-count]').forEach(el=>countIO.observe(el));
+    const riseIO = new IntersectionObserver(es=>{ es.forEach(en=>{ if(en.isIntersecting){ en.target.classList.add('in'); riseIO.unobserve(en.target);} }); }, {threshold:.12});
+    document.querySelectorAll('.sec-head, .principles, .menu-grid, .int-grid, .feature, .steps, .support').forEach(el=>{ if(el.getBoundingClientRect().top > innerHeight) riseIO.observe(el); });
+  }
+
+  const slides=[...document.querySelectorAll('.slide')], dots=[...document.querySelectorAll('.dots button')];
+  let cur=0, timer=null;
+  const show=n=>{ cur=(n+slides.length)%slides.length; slides.forEach((el,i)=>el.classList.toggle('on',i===cur)); dots.forEach((d,i)=>d.setAttribute('aria-current',String(i===cur))); };
+  const play=()=>{ if(still) return; clearInterval(timer); timer=setInterval(()=>show(cur+1),5500); };
+  dots.forEach((d,i)=>d.addEventListener('click',()=>{ show(i); play(); }));
+  document.addEventListener('visibilitychange',()=>{ if(document.hidden) clearInterval(timer); else play(); });
+  play();
+
+  const tg = document.getElementById('review-toggle');
+  tg.addEventListener('click', () => {
+    const clean = document.body.classList.toggle('clean');
+    tg.textContent = clean ? '검토 표시 켜기' : '검토 표시 끄기';
+    tg.setAttribute('aria-pressed', String(!clean));
+  });
+})();
+</script>
+
+</body></html>
